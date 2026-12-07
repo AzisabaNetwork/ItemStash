@@ -6,6 +6,7 @@ api-version: '1.21.11'
 softdepend:
   - LifeCore
   - StorageBox
+  - MythicItemFixer
   - MythicItemIdCompat
 commands:
   pickupstash:
