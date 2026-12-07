@@ -5,7 +5,7 @@ plugins {
 }
 
 group = "net.azisaba"
-version = "3.0.3+1.21.11"
+version = "3.0.4+1.21.11"
 
 repositories {
     mavenCentral()
